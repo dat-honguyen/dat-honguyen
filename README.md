@@ -15,8 +15,4 @@ Backend engineer, mostly living in .NET — event sourcing, message-driven syste
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dat-honguyen/dat-honguyen/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dat-honguyen/dat-honguyen/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/dat-honguyen/dat-honguyen/output/github-contribution-grid-snake.svg" />
-</picture>
+<img alt="Dat Ho" src="https://raw.githubusercontent.com/dat-honguyen/dat-honguyen/output/banner.svg" />
